@@ -1,4 +1,4 @@
-# ChestItemDisplay_v1.0
+# ChestItemDisplay
 
 製作者Twitter: @keeema_1
 
