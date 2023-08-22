@@ -1,6 +1,6 @@
 # ChestItemDisplay
 
-製作者Twitter: @keeema_1
+製作者Twitter: [@keeema_1](https://twitter.com/keeema_1)
 
 Minecraft Java Edition version 1.20.1 用
 
