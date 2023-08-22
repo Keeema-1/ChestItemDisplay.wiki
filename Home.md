@@ -4,7 +4,7 @@
 
 Minecraft Java Edition version 1.20.1 用
 
-最新リリースは[こちら](https://github.com/Keeema-1/ChestItemDisplay/releases/latest)
+**最新リリースは**[**こちら**](https://github.com/Keeema-1/ChestItemDisplay/releases/latest)
 
 チェストに設置した額縁（および輝く額縁）の判定を無くすことができるデータパックです。
 
