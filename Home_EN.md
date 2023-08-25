@@ -5,7 +5,7 @@ Produced by [@keeema_1](https://twitter.com/keeema_1) (Twitter)
 
 For Minecraft Java Edition version 1.20.1
 
-**Latest release is**[**here**](https://github.com/Keeema-1/ChestItemDisplay/releases/latest)
+**Latest release is **[**here**](https://github.com/Keeema-1/ChestItemDisplay/releases/latest)
 
 This is a datapack that can eliminate click collisions of item frames (and glow item frames) placed on chests (including trapped chests and barrels).
 
