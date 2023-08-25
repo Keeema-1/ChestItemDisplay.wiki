@@ -51,7 +51,7 @@ At that time, the rotated angle will be reset.
 ***
 
 - 4,5,6,7 turns:
-  - Items are placed closer to the chest.
+  - The items is placed closer to the chest.
 
 <img width="600" alt="cid6" src="https://github.com/Keeema-1/ChestItemDisplay/assets/92374693/516e7bbc-bfae-4c5b-8eea-2e58e38d32b8">
 （Left：0 turn,　Right： 4 turns）
