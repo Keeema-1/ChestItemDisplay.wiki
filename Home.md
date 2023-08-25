@@ -1,3 +1,4 @@
+【**日本語**｜[English](https://github.com/Keeema-1/ChestItemDisplay/wiki/Home_EN)】
 # ChestItemDisplay
 
 製作者Twitter: [@keeema_1](https://twitter.com/keeema_1)
