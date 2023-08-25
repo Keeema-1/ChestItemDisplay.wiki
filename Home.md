@@ -8,7 +8,7 @@ Minecraft Java Edition version 1.20.1 用
 
 導入方法は[こちら](https://github.com/Keeema-1/ChestItemDisplay/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%91%E3%83%83%E3%82%AF%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95)
 
-チェストに設置した額縁（および輝く額縁）の判定を無くすことができるデータパックです。
+チェスト（トラップチェスト、樽を含む）に設置した額縁（および輝く額縁）の判定を無くすことができるデータパックです。
 
 <img width="600" alt="cid1" src="https://github.com/Keeema-1/ChestItemDisplay/assets/92374693/408ca538-4346-4e1e-9c15-f786361a9bd8">
 
