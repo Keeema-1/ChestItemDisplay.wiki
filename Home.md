@@ -3,7 +3,7 @@
 
 製作者Twitter: [@keeema_1](https://twitter.com/keeema_1)
 
-Minecraft Java Edition version 1.20.1 用
+Minecraft Java Edition version 1.20.1 / 1.20.6 / 1.21.1 用
 
 **最新リリースは**[**こちら**](https://github.com/Keeema-1/ChestItemDisplay/releases/latest)
 
