@@ -3,7 +3,7 @@
 
 Produced by [@keeema_1](https://twitter.com/keeema_1) (Twitter)
 
-For Minecraft Java Edition version 1.20.1
+For Minecraft Java Edition version 1.20.1 / 1.20.6 / 1.21.1
 
 **Latest release is** [**here**](https://github.com/Keeema-1/ChestItemDisplay/releases/latest)
 
